@@ -15,7 +15,6 @@ I build backend services that stay correct under concurrency and keep running wh
 | **Placement Portal** | Campus hiring platform for students, companies and admins. 57 documented API paths, rotating refresh tokens, versioned Redis caching, Celery jobs with a dead-letter list, 223 tests. | Flask, Vue 3, SQLAlchemy, Redis, Celery | [Code](https://github.com/Jainparth22/PlacementPortalApp) |
 | **Healthcare Appointment Manager** | Clinic booking where two patients cannot take the same slot (compare-and-set holds, idempotency keys, race tests). Gemini triage and summaries with a deterministic fallback, email outbox, Google Calendar sync. | FastAPI, PostgreSQL, Redis, Celery, Docker | [Code](https://github.com/Jainparth22/Healthcare-Appointment-Follow-up-Manager) |
 | **InventoryPro** | Inventory SaaS where stock changes only through valid order-state transitions. Edge-verified JWT, Recharts dashboards, PWA. | Next.js, TypeScript, Prisma, PostgreSQL | [Code](https://github.com/Jainparth22/Inventory-app) / [Live](https://inventory-parth.vercel.app) |
-| **BeatKeeper** | Crash-safe, offline-first capture of two 400 Hz sensors: disk-first storage, idempotent cloud sync, chaos test and loss auditor. Synthetic data, tested on a PC, built with AI assistance. | Python, SQLite | [Code](https://github.com/Jainparth22/MayaCardio) |
 
 ## Machine learning
 
@@ -40,6 +39,10 @@ I build backend services that stay correct under concurrency and keep running wh
 | [Ticket booking](https://github.com/Jainparth22/high-concurrency-ticket-booking) | Optimistic locking, expiring holds, saga with compensation |
 
 These run locally; payments and some storage are simulated.
+
+## Other projects
+
+- [BeatKeeper](https://github.com/Jainparth22/MayaCardio): crash-safe, offline-first capture of two 400 Hz sensors, with a chaos test and loss auditor. Synthetic data, tested on a PC, built with AI assistance.
 
 ## How I work
 
