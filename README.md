@@ -35,7 +35,7 @@ I build backend services that stay correct under concurrency and keep running wh
 |---|---|
 | [URL shortener](https://github.com/Jainparth22/distributed-url-shortener) | Base62 codes, LRU cache with single-flight, JWT |
 | [Rate limiter](https://github.com/Jainparth22/distributed-rate-limiter) | Five algorithms, Redis or in-memory, fail-open or fail-closed |
-| [Real-time chat](https://github.com/Jainparth22/scalable-realtime-chat) | WebSockets, Redis Pub/Sub backplane, transactional outbox |
+| [Real-time chat](https://github.com/Jainparth22/scalable-realtime-chat) | WebSockets, Redis-assigned ordering and history, Pub/Sub signalling, resume after disconnect |
 | [News feed](https://github.com/Jainparth22/scalable-newsfeed-system) | Push, pull and hybrid fan-out, cursor pagination |
 | [Ticket booking](https://github.com/Jainparth22/high-concurrency-ticket-booking) | Optimistic locking, expiring holds, saga with compensation |
 
