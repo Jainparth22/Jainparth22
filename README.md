@@ -43,6 +43,8 @@ These run locally; payments and some storage are simulated.
 ## Other projects
 
 - [BeatKeeper](https://github.com/Jainparth22/MayaCardio): crash-safe, offline-first capture of two 400 Hz sensors, with a chaos test and loss auditor. Synthetic data, tested on a PC, built with AI assistance.
+- [Hospital Management](https://github.com/Jainparth22/Hospital-Management-App-HMA): role-based appointment system with overlap-safe booking, background reports and a simulated payment screen (Flask, Vue, Redis, Celery).
+- [Household Services](https://github.com/Jainparth22/Household-Services-Application-HSA): service marketplace with customer, professional and admin roles, an approval workflow and background exports (Flask, Vue, Redis, Celery).
 
 ## How I work
 
