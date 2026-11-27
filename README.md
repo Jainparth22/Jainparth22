@@ -1,6 +1,6 @@
 # Parth Jain
 
-Backend and ML engineer. B.Tech CSE at VIT Bhopal and BS Data Science at IIT Madras, studied side by side. Final year.
+Backend and ML engineer. B.Tech CSE from VIT Bhopal (provisional degree; final degree May 2027), also completing a BS in Data Science at IIT Madras. Available to join immediately.
 
 **Portfolio:** [porfoliosample-zeta.vercel.app](https://porfoliosample-zeta.vercel.app/)  |  [LinkedIn](https://www.linkedin.com/in/jainparth22)  |  [Email](mailto:parthjain0722@gmail.com)
 
@@ -8,13 +8,14 @@ Backend and ML engineer. B.Tech CSE at VIT Bhopal and BS Data Science at IIT Mad
 
 I build backend services that stay correct under concurrency and keep running when a dependency fails, and ML systems whose results I can defend with an experiment log. I am looking for SDE, backend, or ML-focused engineering roles at teams that care about system design and reliability.
 
-## Live projects
+## Main projects
 
 | Project | What it is | Stack | Links |
 |---|---|---|---|
-| **Placement Portal** | Campus hiring platform for students, recruiters and admins. 53 documented REST endpoints, stateful JWT logout (JTI blacklist), Redis caching, Celery jobs, and fallbacks at every dependency. | Flask, Vue 3, SQLAlchemy, Redis, Celery | [Code](https://github.com/Jainparth22/PlacementPortalApp) / [Live](https://ppa-v5.fly.dev) |
-| **Healthcare Appointment Manager** | Clinic booking where two patients cannot take the same slot (compare-and-set holds, idempotency keys, race tests). Gemini triage and summaries with a deterministic fallback, email outbox, Google Calendar sync. | FastAPI, PostgreSQL, Redis, Celery, Docker | [Code](https://github.com/Jainparth22/Healthcare-Appointment-Follow-up-Manager) / [Live](https://hcv-parth.up.railway.app/) |
+| **Placement Portal** | Campus hiring platform for students, companies and admins. 57 documented API paths, rotating refresh tokens, versioned Redis caching, Celery jobs with a dead-letter list, 223 tests. | Flask, Vue 3, SQLAlchemy, Redis, Celery | [Code](https://github.com/Jainparth22/PlacementPortalApp) |
+| **Healthcare Appointment Manager** | Clinic booking where two patients cannot take the same slot (compare-and-set holds, idempotency keys, race tests). Gemini triage and summaries with a deterministic fallback, email outbox, Google Calendar sync. | FastAPI, PostgreSQL, Redis, Celery, Docker | [Code](https://github.com/Jainparth22/Healthcare-Appointment-Follow-up-Manager) |
 | **InventoryPro** | Inventory SaaS where stock changes only through valid order-state transitions. Edge-verified JWT, Recharts dashboards, PWA. | Next.js, TypeScript, Prisma, PostgreSQL | [Code](https://github.com/Jainparth22/Inventory-app) / [Live](https://inventory-parth.vercel.app) |
+| **BeatKeeper** | Crash-safe, offline-first capture of two 400 Hz sensors: disk-first storage, idempotent cloud sync, chaos test and loss auditor. Synthetic data, tested on a PC, built with AI assistance. | Python, SQLite | [Code](https://github.com/Jainparth22/MayaCardio) |
 
 ## Machine learning
 
@@ -24,7 +25,7 @@ I build backend services that stay correct under concurrency and keep running wh
 | [FinSight AI](https://github.com/Jainparth22/Langchain-Workshop) | Multi-agent RAG over financial documents: LangGraph, BM25 plus FAISS with rank fusion, cross-encoder reranking, guardrails, RAGAS evaluation. |
 | [Toxic comment classifier](https://github.com/Jainparth22/MLtextclassificationpipeline) | 0.826 Macro F1, top ~150 of 600+ teams, classical ML only. Stacking beat voting; SMOTE tested and rejected. |
 | [Solari demand forecasting](https://github.com/Jainparth22/Cerebal-ross-store-sales-problem) | 970K rows, 1,115 hubs, LightGBM, XGBoost and CatBoost behind a FastAPI service with CI. |
-| Hugging Face semantic matcher | FlashText, KeyBERT and BGE embeddings in tiers; 50% lower inference memory with one shared model instance. |
+| [Resume and job match analyzer](https://huggingface.co/spaces/parthjain/ResumeAnalyser) | Live on Hugging Face Spaces, with [code](https://github.com/Jainparth22/Resumeanalyser). BGE retrieval, cross-encoder reranking and per-requirement evidence; one shared model instance cut inference memory by about 50%. |
 
 ## System design
 
@@ -56,7 +57,7 @@ These run locally; payments and some storage are simulated.
 
 ## Education and credentials
 
-- B.Tech CSE, VIT Bhopal (expected 2027)
+- B.Tech CSE, VIT Bhopal: provisional degree awarded, final degree May 2027
 - BS Data Science and Applications, IIT Madras (expected 2027): Diploma in Programming, Diploma in Data Science, two advanced certificates
 - NPTEL Elite certificates (Machine Learning, Marketing Analytics), HackerRank SQL (Advanced), Coursera Supervised ML, AWS Educate badges
 - MPOnline (Govt. of MP and TCS JV) AI/ML and software engineering internship, May to Jul 2026
