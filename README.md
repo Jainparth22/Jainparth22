@@ -21,7 +21,7 @@ I build backend services that stay correct under concurrency and keep running wh
 | Project | Result |
 |---|---|
 | [Smart MCQ Solver](https://github.com/Jainparth22/SmartMCQsolver) | 0.75084 MAP@3 (Kaggle private) on a 2,000-row STEM dataset. Fine-tuning lost to zero-shot LLM logit scoring, and the repo documents all 16 approaches. |
-| [FinSight AI](https://github.com/Jainparth22/Langchain-Workshop) | Multi-agent RAG over financial documents: LangGraph, BM25 plus FAISS with rank fusion, cross-encoder reranking, guardrails, RAGAS evaluation. |
+| [FinSight AI](https://github.com/Jainparth22/Langchain-Workshop) | Multi-agent Q&A demo over fictional financial reports: LangGraph with tool calling and a critic step, BM25 plus FAISS with reranking, FastAPI web app with chat history. |
 | [Toxic comment classifier](https://github.com/Jainparth22/MLtextclassificationpipeline) | 0.826 Macro F1, top ~150 of 600+ teams, classical ML only. Stacking beat voting; SMOTE tested and rejected. |
 | [Solari demand forecasting](https://github.com/Jainparth22/Cerebal-ross-store-sales-problem) | 42-day demand forecasts for 1,115 hubs with LightGBM; 0.122 RMSLE against 0.142 for a seasonal median on held-back weeks. FastAPI and CI. |
 | [Resume and job match analyzer](https://huggingface.co/spaces/parthjain/ResumeAnalyser) | Live on Hugging Face Spaces, with [code](https://github.com/Jainparth22/Resumeanalyser). BGE retrieval, cross-encoder reranking and per-requirement evidence; one shared model instance cut inference memory by about 50%. |
