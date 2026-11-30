@@ -13,7 +13,7 @@ I build backend services that stay correct under concurrency and keep running wh
 | Project | What it is | Stack | Links |
 |---|---|---|---|
 | **Placement Portal** | Campus hiring platform for students, companies and admins. 58 documented API paths, rotating refresh tokens, versioned Redis caching, Celery jobs with a dead-letter list, 249 tests. | Flask, Vue 3, SQLAlchemy, Redis, Celery | [Code](https://github.com/Jainparth22/PlacementPortalApp) |
-| **Healthcare Appointment Manager** | Clinic booking where two patients cannot take the same slot (compare-and-set holds, idempotency keys, race tests). Gemini triage and summaries with a deterministic fallback, email outbox, Google Calendar sync. | FastAPI, PostgreSQL, Redis, Celery, Docker | [Code](https://github.com/Jainparth22/Healthcare-Appointment-Follow-up-Manager) |
+| **Healthcare Appointment Manager** | Clinic booking where conditional updates stop two patients taking one slot, and a stale cancel or reschedule cannot free another booking. AI summaries with a fallback, email outbox, Google Calendar sync. 59 tests. | FastAPI, PostgreSQL, Redis, Celery, Docker | [Code](https://github.com/Jainparth22/Healthcare-Appointment-Follow-up-Manager) |
 | **InventoryPro** | Inventory app where each order or batch step and its stock change happen in one transaction, so simultaneous requests cannot oversell. Recharts dashboards, 9 API tests. | Next.js, TypeScript, Prisma, PostgreSQL | [Code](https://github.com/Jainparth22/Inventory-app) / [Live](https://inventory-parth.vercel.app) (login on request) |
 
 ## Machine learning
