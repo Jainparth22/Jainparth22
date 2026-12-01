@@ -20,7 +20,7 @@ I build backend services that stay correct under concurrency and keep running wh
 
 | Project | Result |
 |---|---|
-| [Smart MCQ Solver](https://github.com/Jainparth22/SmartMCQsolver) | Compared neural, stacked, fine-tuned and LLM approaches on 5-option science questions. Near-duplicate rows pushed random-split scores up to 0.99; with them grouped, the small models reached about 0.57 MAP@3 and Qwen2.5-1.5B letter scoring, with no training, 0.83 on a 500-question sample. |
+| [Smart MCQ Solver](https://github.com/Jainparth22/SmartMCQsolver) | Compared neural, stacked, fine-tuned and LLM approaches on 5-option science questions. Near-duplicate rows pushed random-split scores up to 0.99; with them grouped, the small models reached about 0.57 MAP@3 and Qwen2.5-1.5B letter scoring, with no training, 0.87 on a 500-question sample when averaged over five orders of the options. Retrieved Wikipedia passages helped a little (0.81 to 0.85); a redesigned network and text processing did not. |
 | [FinSight AI](https://github.com/Jainparth22/Langchain-Workshop) | Multi-agent Q&A demo over fictional financial reports: LangGraph with tool calling and a critic step, BM25 plus FAISS with reranking, FastAPI web app with chat history. |
 | [Toxic comment classifier](https://github.com/Jainparth22/MLtextclassificationpipeline) | 0.826 Macro F1, top ~150 of 600+ teams, classical ML only. Stacking beat voting; SMOTE tested and rejected. |
 | [Solari demand forecasting](https://github.com/Jainparth22/Cerebal-ross-store-sales-problem) | 42-day demand forecasts for 1,115 hubs with LightGBM; 0.122 RMSLE against 0.142 for a seasonal median on held-back weeks. FastAPI and CI. |
